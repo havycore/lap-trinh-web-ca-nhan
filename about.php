@@ -9,15 +9,14 @@
 
     <h2>1. Thông tin cá nhân</h2>
     <p>Xin chào! Mình là Hà Vy, hiện đang là sinh viên ngành Công nghệ thông tin.</p>
-    <p>Mình đang học tập và tìm hiểu về lập trình web cũng như các công nghệ phần mềm.</p>
 
-    <h2>2. Các dự án đã thực hiện</h2>
-    <ul>
-        <li>Ứng dụng quản lý kho hàng sử dụng Java và SQL Server.</li>
-        <li>Website luyện tập trắc nghiệm theo chủ đề (dự án học phần Lập trình Web).</li>
-    </ul>
+    <h2>2. Lĩnh vực đang học tập</h2>
+    <p>Mình đang tìm hiểu về lập trình web, PHP, HTML và các kiến thức lập trình cơ bản.</p>
 
-    <h2>3. Mục tiêu học tập</h2>
-    <p>Mình mong muốn nâng cao kiến thức lập trình, rèn luyện kỹ năng thực hành và phát triển các sản phẩm phần mềm hữu ích.</p>
+    <h2>3. Bài tập và thực hành</h2>
+    <p>Mình đang thực hiện các bài tập thực hành trong học phần Lập trình Web để củng cố kiến thức và rèn luyện kỹ năng lập trình.</p>
+
+    <h2>4. Mục tiêu</h2>
+    <p>Mình mong muốn tích lũy thêm kiến thức, kinh nghiệm thực hành và từng bước xây dựng những sản phẩm phần mềm của riêng mình.</p>
 </body>
 </html>
